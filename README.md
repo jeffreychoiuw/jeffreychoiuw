@@ -10,6 +10,7 @@ I am a senior student at the University of Washington Bothell studying Data Visu
 - **Tableau** - Interactive dashboard design and storytelling
 
 ### Project Links
+- [Network Analysis of Sound Transit Railway (BDATA411)](https://jeffreychoiuw.github.io/Sound-Transit-Railway-Network/)
 - [Data Narrative of WA Vehicle Crashes (BDATA497)](https://jeffreychoiuw.github.io/WA-Crashes/)
 - [Public Data Audit of OFLC H-1B Disclosure Data (BDATA497)](https://docs.google.com/presentation/d/1Gu5vJdBrmopVE_25ipPYxapIXr06QuocUndleeYqRvM/edit?usp=sharing)
 - [Industry AI Ethics Assessment of Microsoft Research Paper (BIS490)](https://docs.google.com/document/d/15ai8d6TOvl8-SlGDqDhF2vcumNNP5dzape_lEMCh11M/edit?tab=t.0)
